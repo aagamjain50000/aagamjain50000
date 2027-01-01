@@ -1,116 +1,60 @@
-<div align="center">
+<!-- The images on this page are generated. Edit scripts/generate.py, then run: python3 scripts/generate.py -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3d3e,100:00ff9c&height=180&section=header&text=Aagam%20Jain&fontSize=48&fontColor=00ff9c&fontAlignY=38&desc=Backend%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20Builder&descAlignY=58&descSize=16" width="100%"/>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"><img src="./assets/hero-dark.svg" width="820" alt="Aagam Jain, Backend and Full-Stack Engineer. I build the parts of a system nobody sees: rule engines, background workers, and the indexes that keep queries fast."></picture>
+</p>
 
-<a href="https://github.com/aagamjain50000">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=620&lines=%24+whoami;%3E+Backend+engineer+%7C+Python+%2B+Django;%3E+Building+scalable+APIs+with+Celery+%2B+Redis;%3E+Shipping+full-stack+apps+with+React+%2B+Next.js;%3E+Hacking+on+AI-driven+products+with+LLMs" alt="Typing SVG" />
-</a>
+<p>
+  <a href="https://github.com/aagamjain50000?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-repos-light.svg"><img src="./assets/link-repos-dark.svg" height="32" alt="Repositories"></picture></a>
+  <a href="https://hrms-lite-frontend-nine-iota.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-demo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-demo-light.svg"><img src="./assets/link-demo-dark.svg" height="32" alt="Live demo: HRMS Lite"></picture></a>
+</p>
 
-<br/>
+I work mostly in Python and JavaScript, from the data model up to the UI. What I enjoy most is the backend work that decides whether an app holds up under load: rule engines, Celery workers, caching and indexes. I've also built an AI-driven 3D game on the side.
 
-<img src="https://komarev.com/ghpvc/?username=aagamjain50000&style=flat-square&color=00ff9c&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/aagamjain50000?style=flat-square&color=00ff9c&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/status-shipping_code-00ff9c?style=flat-square&labelColor=0d1117" />
+<br>
 
-</div>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/head-projects-light.svg"><img src="./assets/head-projects-dark.svg" width="820" alt="01 Projects: Built end to end: API, workers, database and UI."></picture>
+</p>
 
----
+<p>
+  <a href="https://github.com/aagamjain50000/taskflow-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-taskflow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-taskflow-light.svg"><img src="./assets/project-taskflow-dark.svg" width="410" alt="TaskFlow Engine: tasks assign themselves using rules and Celery workers. Designed for 100k users and 1M tasks. Django, Celery, Redis, Postgres, Docker."></picture></a><a href="https://github.com/aagamjain50000/prompt-war"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-promptwar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-promptwar-light.svg"><img src="./assets/project-promptwar-dark.svg" width="410" alt="Road Rash: Sentience: a 3D bike racer with NPCs that remember you and trash-talk you live via an LLM. Three.js, Next.js, FastAPI, WebSockets, Gemini."></picture></a>
+  <a href="https://hrms-lite-frontend-nine-iota.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-hrms-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-hrms-light.svg"><img src="./assets/project-hrms-dark.svg" width="410" alt="HRMS Lite: employee management and daily attendance, deployed live. React, Vite, Django REST Framework, Postgres."></picture></a><a href="https://github.com/aagamjain50000/kata"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-kata-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-kata-light.svg"><img src="./assets/project-kata-dark.svg" width="410" alt="Checkout Kata: supermarket checkout with bundle-discount pricing rules as reusable classes. Python, Django."></picture></a>
+</p>
 
-### `~/aagam $ cat about_me.py`
+Source for HRMS Lite: [backend](https://github.com/aagamjain50000/hrms-lite-backend) and [frontend](https://github.com/aagamjain50000/hrms-lite-frontend). Also a [file upload application](https://github.com/aagamjain50000/File-upload-application) with its [frontend](https://github.com/aagamjain50000/file-upload-application-frontend).
 
-```python
-class Developer:
-    def __init__(self):
-        self.username = "aagamjain50000"
-        self.role     = "Software Engineer"
-        self.focus    = ["Backend Systems", "Full-Stack Apps", "AI Products"]
-        self.stack    = {
-            "backend":  ["Python", "Django", "DRF", "FastAPI", "Celery"],
-            "frontend": ["React", "Next.js", "Vite", "Three.js"],
-            "data":     ["PostgreSQL", "Redis", "SQLite"],
-            "devops":   ["Docker", "Google Cloud Run", "Vercel", "GitHub Actions"],
-        }
+<br>
 
-    def current_mission(self):
-        return "Designing systems that scale to 1M+ records without breaking a sweat"
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-engineering-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/head-engineering-light.svg"><img src="./assets/head-engineering-dark.svg" width="820" alt="02 Under the hood: The decisions that make the projects hold up."></picture>
+</p>
 
-    def __str__(self):
-        return "while (alive) { learn(); build(); ship(); }"
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-scale-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stat-scale-light.svg"><img src="./assets/stat-scale-dark.svg" width="410" alt="1M tasks in TaskFlow's seed data, assigned by Celery workers so the API never waits."></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-latency-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stat-latency-light.svg"><img src="./assets/stat-latency-dark.svg" width="410" alt="Under 200 ms response target for TaskFlow's hot endpoints, met with Redis caching keyed per page."></picture>
+</p>
 
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/note-concurrency-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/note-concurrency-light.svg"><img src="./assets/note-concurrency-dark.svg" width="410" alt="No double assignments: a unique task-user constraint plus F() counter updates keep workers from racing each other."></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/note-indexes-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/note-indexes-light.svg"><img src="./assets/note-indexes-dark.svg" width="410" alt="Indexes shaped by queries: composite indexes follow eligibility filtering and the my-tasks lookup."></picture>
+</p>
 
-me = Developer()
-print(me)
-```
+<br>
 
----
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/head-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/head-stack-light.svg"><img src="./assets/head-stack-dark.svg" width="820" alt="03 Toolbox: What I reach for, by layer."></picture>
+</p>
 
-### `~/aagam $ ls ./tech-stack`
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg"><img src="./assets/stack-dark.svg" width="820" alt="Backend: Python, Django, DRF, FastAPI, Celery, WebSockets. Frontend: React, Next.js, Vite, Three.js. Data: PostgreSQL, Redis, SQLite. Infra: Docker, Cloud Run, Vercel, GitHub Actions. AI: Gemini."></picture>
+</p>
 
-<div align="center">
+<br>
 
-<img src="https://skillicons.dev/icons?i=python,django,fastapi,js,ts,react,nextjs,vite,threejs&theme=dark" />
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,redis,sqlite,docker,gcp,vercel,githubactions,git,linux,vscode&theme=dark" />
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg"><img src="./assets/footer-dark.svg" width="820" alt="Got something that needs a solid backend? APIs, background jobs, data models that scale, or a full-stack app from zero to deployed."></picture>
+</p>
 
-</div>
-
----
-
-### `~/aagam $ ls ./featured-projects`
-
-| 📦 Project | 🧠 What it does | ⚙️ Stack |
-|---|---|---|
-| [**taskflow-engine**](https://github.com/aagamjain50000/taskflow-engine) | Rule-based task assignment engine: tasks assign themselves to the best eligible user. Built for **100k users / 1M tasks**. | `Django` `Celery` `Redis` `PostgreSQL` `Docker` |
-| [**prompt-war** — *Road Rash: Sentience*](https://github.com/aagamjain50000/prompt-war) | 3D bike racing game where NPCs have **persistent memory** and trash-talk you in real time with an LLM. | `Three.js` `R3F` `Next.js` `FastAPI` `WebSockets` `Gemini` |
-| [**hrms-lite**](https://github.com/aagamjain50000/hrms-lite-backend) · [🌐 live](https://hrms-lite-frontend-nine-iota.vercel.app/) | Lightweight HR system for employee management and daily attendance. | `React` `Vite` `DRF` `PostgreSQL` |
-| [**kata**](https://github.com/aagamjain50000/kata) | Supermarket checkout engine with bundle-discount pricing rules, clean OOP design. | `Python` `Django` |
-
----
-
-### `~/aagam $ git log --stats`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aagamjain50000&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&include_all_commits=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aagamjain50000&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&langs_count=8" />
-
-<img src="https://streak-stats.demolab.com?user=aagamjain50000&theme=tokyonight&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aagamjain50000&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-### `~/aagam $ ./snake --eat contributions`
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aagamjain50000/aagamjain50000/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aagamjain50000/aagamjain50000/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/aagamjain50000/aagamjain50000/output/github-snake-dark.svg" />
-</picture>
-
-</div>
-
----
-
-### `~/aagam $ echo $CONTACT`
-
-<div align="center">
-
-<a href="https://github.com/aagamjain50000"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00ff9c" /></a>
-<!-- Add your links: replace the # with your real URLs -->
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff9c" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00ff9c" /></a>
-
-<br/><br/>
-
-```bash
-$ exit 0   # thanks for stopping by ⚡
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:0f3d3e,100:0d1117&height=100&section=footer" width="100%"/>
-
-</div>
+<p>
+  <a href="https://github.com/aagamjain50000?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-repos-light.svg"><img src="./assets/link-repos-dark.svg" height="32" alt="Repositories"></picture></a>
+  <img src="https://komarev.com/ghpvc/?username=aagamjain50000&style=for-the-badge&color=3fb950&label=PROFILE+VIEWS" height="32" alt="Profile views">
+</p>
